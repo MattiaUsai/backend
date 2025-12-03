@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+instance/
+*.db
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+venv/
+.venv/
